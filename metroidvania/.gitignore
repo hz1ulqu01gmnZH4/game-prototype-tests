@@ -1,0 +1,33 @@
+# Rust build artifacts
+rust_metroidvania/target/
+**/*.rs.bk
+*.pdb
+
+# Cargo lock file (optional for applications)
+rust_metroidvania/Cargo.lock
+
+# IDE and editor files
+.idea/
+*.swp
+*.swo
+*~
+.vscode/
+*.iml
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Generated images directory (keep the images)
+# generated_images/
+
+# Debug output
+*.log
+
+# Backup files
+*.backup
+*.bak
+
+# Test coverage
+tarpaulin-report.html
+cobertura.xml
